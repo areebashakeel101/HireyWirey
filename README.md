@@ -176,7 +176,7 @@ hirey-wirey/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/syedmozamilshah/Hirey-Wirey.git
+git clone https://github.com/areebashakeel101/Hirey-Wirey.git
 cd Hirey-Wirey
 ```
 
@@ -464,13 +464,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Tailwind CSS** for utility-first styling
 - **MongoDB** for flexible data storage
 
-## 📞 Support
-
-For support and questions:
-
-- **Email**: syedmozamilshah99@gmail.com
-- **GitHub Issues**: [Create an issue](https://github.com/syedmozamilshah/Hirey-Wirey/issues)
-- **Documentation**: [Project Wiki](https://github.com/syedmozamilshah/Hirey-Wirey/wiki)
 
 ## 🎯 Roadmap
 
@@ -489,7 +482,3 @@ For support and questions:
 - [ ] Enterprise SSO integration
 
 ---
-
-**Made with ❤️ by Syed Mozamil Shah**
-
-For more information, visit the [GitHub repository](https://github.com/syedmozamilshah/Hirey-Wirey) or connect with me on [GitHub](https://github.com/syedmozamilshah).
